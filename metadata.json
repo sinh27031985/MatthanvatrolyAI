@@ -1,0 +1,8 @@
+{
+  "name": "Mắt Thần & Trợ Lý AI",
+  "description": "Người bạn đồng hành học tập thông minh với tính năng Mắt Thần AI giám sát tập trung, bảo vệ mắt, trợ lý bài tập và đồng hồ Pomodoro.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
